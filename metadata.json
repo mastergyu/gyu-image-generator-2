@@ -1,0 +1,5 @@
+{
+  "name": "GYU IMAGE GENERATOR 2",
+  "description": "An application to generate images using Google's Imagen 3 model.",
+  "requestFramePermissions": []
+}
